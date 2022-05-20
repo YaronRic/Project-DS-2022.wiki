@@ -1,1 +1,1 @@
-![האינתיפדה השנייה](https://user-images.githubusercontent.com/103241195/169074556-619cb460-56b9-4507-b402-0c5ea74af823.jpg)
+![image](https://user-images.githubusercontent.com/103241195/169466607-686a156c-08a5-4f98-9118-2c5d2e1533f5.png)
